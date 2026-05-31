@@ -7,7 +7,7 @@ import playformInline from "@playform/inline";
 
 // https://astro.build/config
 export default defineConfig({
-    site: "https://astropie.netlify.app",
+    site: "https://biryanipot.siosnet.com",
     base: "/",
     // trailingSlash: 'always',
     integrations: [alpinejs(), mdx(), (await import("@playform/inline")).default()],

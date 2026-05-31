@@ -1,27 +1,27 @@
 [
 	{
 		"id": 1,
-		"author": "Jane Doe",
-		"review": "The food was amazing! I loved the atmosphere and the service was great."
+		"author": "Priya Menon",
+		"review": "The Hyderabadi chicken biryani is the best in Houston — fragrant, perfectly spiced, and the raita on the side is the perfect touch. We're regulars now."
 	},
 	{
 		"id": 2,
-		"author": "John Smith",
-		"review": "The best Italian food I've ever had. I can't wait to come back!"
+		"author": "Marcus Allen",
+		"review": "Butter chicken and garlic naan were incredible, and the goat dum biryani is a must-order. Warm service and generous portions every time."
 	},
 	{
 		"id": 3,
-		"author": "Alice Johnson",
-		"review": "The pasta was perfectly cooked and the sauce was delicious. I highly recommend this restaurant."
+		"author": "Anita Reddy",
+		"review": "Finally an Indian spot that gets the dum biryani right. The paneer tikka was smoky and the mango lassi was so refreshing. Highly recommend."
 	},
 	{
 		"id": 4,
-		"author": "Bob Brown",
-		"review": "The pizza was fantastic! I will definitely be ordering from here again."
+		"author": "David Nguyen",
+		"review": "Came for lunch and left planning my next visit. The lamb rogan josh and laccha paratha were outstanding. Authentic flavors, real heat when you ask for it."
 	},
 	{
 		"id": 5,
 		"author": "Sarah Wilson",
-		"review": "The tiramisu was to die for. I will be dreaming about it for weeks."
+		"review": "The gulab jamun was warm and just the right amount of sweet — I'll be dreaming about it for weeks. The whole table loved the tandoori platter."
 	}
 ]

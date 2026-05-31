@@ -1,397 +1,267 @@
 [
 	{
 		"id": 1,
-		"slug": "antipasti",
-		"prettyName": "Antipasti",
-		"description": "Start your meal with one of our delicious appetizers.",
+		"slug": "starters",
+		"prettyName": "Starters",
+		"description": "Begin your meal with our freshly made street-style appetizers and tandoor bites.",
 		"plates": [
 			{
-				"name": "Bruschetta",
-				"description": "Grilled bread topped with fresh tomatoes, garlic, basil, and olive oil.",
+				"name": "Vegetable Samosa",
+				"description": "Crisp golden pastry filled with spiced potatoes and green peas, served with mint and tamarind chutneys.",
 				"price": 6.5
 			},
 			{
-				"name": "Caprese",
-				"description": "Slices of mozzarella, tomatoes, and basil drizzled with balsamic glaze.",
-				"price": 8.5
+				"name": "Onion Bhaji",
+				"description": "Thinly sliced onions folded in seasoned chickpea batter and fried until crisp.",
+				"price": 6.5
 			},
 			{
-				"name": "Arancini",
-				"description": "Crispy risotto balls filled with cheese and served with marinara sauce.",
-				"price": 7.5
+				"name": "Aloo Tikki",
+				"description": "Pan-seared spiced potato patties topped with chutney, yogurt, and a sprinkle of chaat masala.",
+				"price": 7
 			},
 			{
-				"name": "Prosciutto e Melone",
-				"description": "Cured ham paired with sweet cantaloupe.",
+				"name": "Chicken 65",
+				"description": "South Indian favorite — boneless chicken marinated in chili, ginger, and curry leaves, then crisp-fried.",
+				"price": 9.5
+			},
+			{
+				"name": "Paneer Tikka",
+				"description": "Cubes of house-made paneer marinated in yogurt and spices, charred in the tandoor with peppers and onion.",
 				"price": 9
 			},
 			{
-				"name": "Antipasto Platter",
-				"description": "A selection of cured meats, cheeses, and marinated vegetables.",
-				"price": 12
+				"name": "Gobi Manchurian",
+				"description": "Crispy cauliflower tossed in a tangy Indo-Chinese garlic and chili sauce.",
+				"price": 8.5
 			}
 		]
 	},
 	{
 		"id": 2,
-		"slug": "insalate",
-		"prettyName": "Insalate",
-		"description": "Fresh and healthy salads made with seasonal ingredients.",
+		"slug": "biryani",
+		"prettyName": "Biryani",
+		"description": "Our specialty. Long-grain basmati layered with our chefs' spice blend and slow dum-cooked, served with raita and salan.",
 		"plates": [
 			{
-				"name": "Caesar Salad",
-				"description": "Crisp romaine with parmesan, croutons, and Caesar dressing.",
-				"price": 7.5
+				"name": "Hyderabadi Chicken Biryani",
+				"description": "Our signature dish — marinated chicken layered with fragrant basmati, saffron, and fried onions, sealed and dum-cooked. Served with cooling raita.",
+				"price": 15.5
 			},
 			{
-				"name": "Panzanella",
-				"description": "Tuscan bread salad with tomatoes, cucumbers, and basil.",
-				"price": 8
-			},
-			{
-				"name": "Insalata Mista",
-				"description": "Mixed greens with cherry tomatoes, cucumbers, and a light vinaigrette.",
-				"price": 6.5
-			},
-			{
-				"name": "Caprese Salad",
-				"description": "Fresh mozzarella, tomatoes, and basil with balsamic reduction.",
-				"price": 9
-			},
-			{
-				"name": "Arugula Salad",
-				"description": "Peppery arugula with shaved parmesan and lemon dressing.",
-				"price": 7
-			}
-		]
-	},
-	{
-		"id": 3,
-		"slug": "zuppe",
-		"prettyName": "Zuppe",
-		"description": "Warm up with one of our delicious soups.",
-		"plates": [
-			{
-				"name": "Minestrone",
-				"description": "Hearty vegetable soup with beans and pasta.",
-				"price": 6.5
-			},
-			{
-				"name": "Zuppa Toscana",
-				"description": "Creamy soup with potatoes, sausage, and kale.",
-				"price": 7.5
-			},
-			{
-				"name": "Tomato Basil Soup",
-				"description": "Rich tomato soup with fresh basil.",
-				"price": 5.5
-			},
-			{
-				"name": "Lentil Soup",
-				"description": "Healthy lentil soup with vegetables and herbs.",
-				"price": 6
-			},
-			{
-				"name": "Seafood Bisque",
-				"description": "Creamy soup with a medley of seafood.",
-				"price": 9.5
-			}
-		]
-	},
-	{
-		"id": 4,
-		"slug": "first-courses",
-		"prettyName": "First Courses",
-		"description": "Savor the flavors of our exquisite first courses.",
-		"plates": [
-			{
-				"name": "Spaghetti Carbonara",
-				"description": "Classic pasta with pancetta, eggs, and parmesan.",
-				"price": 12
-			},
-			{
-				"name": "Lasagna Bolognese",
-				"description": "Layered pasta with rich meat sauce and béchamel.",
-				"price": 14
-			},
-			{
-				"name": "Risotto alla Milanese",
-				"description": "Creamy saffron risotto.",
-				"price": 13.5
-			},
-			{
-				"name": "Penne Arrabbiata",
-				"description": "Spicy tomato sauce with garlic and chili peppers.",
-				"price": 11.5
-			},
-			{
-				"name": "Gnocchi al Pesto",
-				"description": "Potato dumplings in basil pesto sauce.",
-				"price": 12.5
-			}
-		]
-	},
-	{
-		"id": 5,
-		"slug": "second-courses",
-		"prettyName": "Second Courses",
-		"description": "Indulge in our hearty and satisfying main courses.",
-		"plates": [
-			{
-				"name": "Osso Buco",
-				"description": "Braised veal shank with gremolata and risotto.",
-				"price": 19.5
-			},
-			{
-				"name": "Pollo alla Cacciatora",
-				"description": "Chicken stewed with tomatoes, peppers, and herbs.",
-				"price": 16.5
-			},
-			{
-				"name": "Bistecca alla Fiorentina",
-				"description": "Grilled T-bone steak seasoned with olive oil and herbs.",
-				"price": 25
-			},
-			{
-				"name": "Grilled Sea Bass",
-				"description": "Fresh sea bass with lemon and herbs.",
+				"name": "Goat Dum Biryani",
+				"description": "Tender bone-in goat slow-cooked with aromatic basmati, whole spices, and herbs in the traditional dum style.",
 				"price": 18.5
 			},
 			{
-				"name": "Eggplant Parmesan",
-				"description": "Baked layers of eggplant, marinara, and mozzarella.",
+				"name": "Lamb Biryani",
+				"description": "Succulent lamb marinated overnight and layered with saffron basmati, sealed and steamed to perfection.",
+				"price": 18.5
+			},
+			{
+				"name": "Vegetable Biryani",
+				"description": "Seasonal vegetables and paneer dum-cooked with basmati, saffron, and toasted cashews. Served with raita.",
+				"price": 13.5
+			},
+			{
+				"name": "Prawn Biryani",
+				"description": "Plump gulf prawns simmered in coastal spices and layered with fragrant basmati rice.",
+				"price": 17.5
+			},
+			{
+				"name": "Egg Biryani",
+				"description": "Soft-boiled eggs folded into spiced basmati with fried onions and fresh herbs.",
+				"price": 13
+			},
+			{
+				"name": "Paneer Biryani",
+				"description": "House-made paneer dum-cooked with saffron basmati, caramelized onions, and warm spices. Served with raita.",
 				"price": 14.5
 			}
 		]
 	},
 	{
-		"id": 6,
-		"slug": "side-dishes",
-		"prettyName": "Side Dishes",
-		"description": "Complement your meal with our delightful side dishes.",
+		"id": 3,
+		"slug": "curries",
+		"prettyName": "Curries",
+		"description": "Slow-simmered classics from across India, finished with fresh cream, ghee, and hand-ground spices.",
 		"plates": [
 			{
-				"name": "Grilled Vegetables",
-				"description": "A mix of seasonal vegetables grilled to perfection.",
-				"price": 5.5
+				"name": "Butter Chicken",
+				"description": "Tandoor-roasted chicken simmered in a velvety tomato, butter, and cream sauce with a hint of fenugreek.",
+				"price": 15.5
 			},
 			{
-				"name": "Roasted Potatoes",
-				"description": "Crispy potatoes seasoned with rosemary and olive oil.",
-				"price": 4.5
+				"name": "Chicken Tikka Masala",
+				"description": "Char-grilled chicken tikka in a rich, lightly spiced onion-tomato gravy.",
+				"price": 15.5
 			},
 			{
-				"name": "Spinach with Garlic",
-				"description": "Sautéed spinach with fresh garlic.",
+				"name": "Paneer Makhani",
+				"description": "House-made paneer in a smooth, buttery tomato-cashew sauce.",
+				"price": 14
+			},
+			{
+				"name": "Dal Makhani",
+				"description": "Black lentils and kidney beans slow-cooked overnight with butter and cream until rich and silky.",
+				"price": 12.5
+			},
+			{
+				"name": "Lamb Rogan Josh",
+				"description": "Kashmiri-style lamb braised in an aromatic gravy of yogurt, fennel, and warm spices.",
+				"price": 17.5
+			},
+			{
+				"name": "Chana Masala",
+				"description": "Chickpeas simmered in a tangy ginger-tomato gravy with toasted whole spices.",
+				"price": 12
+			},
+			{
+				"name": "Saag Paneer",
+				"description": "Creamed spinach with cubes of house-made paneer, finished with garlic and ginger.",
+				"price": 13.5
+			},
+			{
+				"name": "Malai Kofta",
+				"description": "Soft paneer and vegetable dumplings in a mild, creamy cashew-tomato sauce.",
+				"price": 13.5
+			}
+		]
+	},
+	{
+		"id": 4,
+		"slug": "tandoor",
+		"prettyName": "Tandoor",
+		"description": "Marinated and char-grilled in our blazing clay tandoor oven, served sizzling.",
+		"plates": [
+			{
+				"name": "Tandoori Chicken",
+				"description": "Half chicken marinated in yogurt, lemon, and red spices, roasted in the tandoor until smoky and tender. Half order available.",
+				"price": 14.5
+			},
+			{
+				"name": "Chicken Tikka",
+				"description": "Boneless chicken thigh marinated in spiced yogurt and char-grilled with peppers and onion.",
+				"price": 14
+			},
+			{
+				"name": "Seekh Kebab",
+				"description": "Minced lamb seasoned with ginger, herbs, and spices, hand-skewered and grilled.",
+				"price": 14.5
+			},
+			{
+				"name": "Tandoori Prawns",
+				"description": "Jumbo prawns marinated in carom seed and chili, grilled to a smoky char.",
+				"price": 17
+			},
+			{
+				"name": "Paneer Tikka",
+				"description": "House-made paneer and crisp vegetables marinated in tandoori spices and flame-grilled.",
+				"price": 13.5
+			}
+		]
+	},
+	{
+		"id": 5,
+		"slug": "breads-and-rice",
+		"prettyName": "Breads & Rice",
+		"description": "Fresh-baked breads from the tandoor and fragrant rice to soak up every last bit of curry.",
+		"plates": [
+			{
+				"name": "Garlic Naan",
+				"description": "Soft tandoor-baked flatbread brushed with garlic, butter, and fresh cilantro.",
+				"price": 4
+			},
+			{
+				"name": "Butter Naan",
+				"description": "Pillowy white-flour naan baked in the tandoor and finished with butter.",
+				"price": 3.5
+			},
+			{
+				"name": "Roti",
+				"description": "Whole-wheat flatbread baked fresh in the tandoor.",
+				"price": 3
+			},
+			{
+				"name": "Laccha Paratha",
+				"description": "Flaky, layered whole-wheat bread brushed with ghee.",
+				"price": 4
+			},
+			{
+				"name": "Jeera Rice",
+				"description": "Basmati rice tempered with toasted cumin seeds.",
 				"price": 5
 			},
 			{
-				"name": "Polenta",
-				"description": "Creamy cornmeal with parmesan cheese.",
+				"name": "Plain Basmati Rice",
+				"description": "Steamed long-grain basmati rice.",
+				"price": 4
+			}
+		]
+	},
+	{
+		"id": 6,
+		"slug": "desserts",
+		"prettyName": "Desserts",
+		"description": "End on a sweet note with our traditional house-made Indian desserts.",
+		"plates": [
+			{
+				"name": "Gulab Jamun",
+				"description": "Warm milk-dough dumplings soaked in rose and cardamom syrup.",
+				"price": 5.5
+			},
+			{
+				"name": "Gajar Ka Halwa",
+				"description": "Slow-cooked carrot pudding with milk, ghee, cardamom, and toasted nuts.",
 				"price": 6
 			},
 			{
-				"name": "Caprese Side",
-				"description": "A smaller portion of mozzarella, tomato, and basil.",
-				"price": 4.5
+				"name": "Kheer",
+				"description": "Creamy basmati rice pudding simmered with milk, cardamom, and pistachios.",
+				"price": 5.5
+			},
+			{
+				"name": "Kulfi",
+				"description": "Dense, slow-churned Indian ice cream flavored with cardamom and pistachio.",
+				"price": 5
+			},
+			{
+				"name": "Rasmalai",
+				"description": "Soft paneer discs soaked in sweetened saffron milk, garnished with almonds.",
+				"price": 6
 			}
 		]
 	},
 	{
 		"id": 7,
-		"slug": "pizza",
-		"prettyName": "Pizza",
-		"description": "Enjoy our freshly baked pizzas with a variety of toppings.",
+		"slug": "drinks",
+		"prettyName": "Drinks",
+		"description": "Cool, refreshing classics to balance the heat of the spice.",
 		"plates": [
 			{
-				"name": "Margherita",
-				"description": "Classic pizza with tomato, mozzarella, and basil.",
-				"price": 10.5
-			},
-			{
-				"name": "Quattro Stagioni",
-				"description": "Four seasons pizza with artichokes, ham, mushrooms, and olives.",
-				"price": 12.5
-			},
-			{
-				"name": "Diavola",
-				"description": "Spicy salami with tomato sauce and mozzarella.",
-				"price": 11.5
-			},
-			{
-				"name": "Prosciutto e Funghi",
-				"description": "Ham and mushrooms with mozzarella and tomato sauce.",
-				"price": 12
-			},
-			{
-				"name": "Vegetariana",
-				"description": "A mix of seasonal vegetables and mozzarella.",
-				"price": 11
-			}
-		]
-	},
-	{
-		"id": 8,
-		"slug": "specials",
-		"prettyName": "Specials",
-		"description": "Discover our chef's special creations for the day.",
-		"plates": [
-			{
-				"name": "Truffle Risotto",
-				"description": "Creamy risotto infused with black truffle.",
-				"price": 18.5
-			},
-			{
-				"name": "Lobster Ravioli",
-				"description": "Homemade ravioli filled with lobster in a saffron sauce.",
-				"price": 20.5
-			},
-			{
-				"name": "Porcini Mushroom Pasta",
-				"description": "Fresh pasta with porcini mushrooms and a cream sauce.",
-				"price": 17.5
-			},
-			{
-				"name": "Veal Marsala",
-				"description": "Tender veal in a Marsala wine sauce.",
-				"price": 19.5
-			},
-			{
-				"name": "Stuffed Zucchini Flowers",
-				"description": "Crispy zucchini flowers filled with ricotta and herbs.",
-				"price": 15.5
-			}
-		]
-	},
-	{
-		"id": 9,
-		"slug": "kids-menu",
-		"prettyName": "Kids Menu",
-		"description": "Delicious and fun meals for our younger guests.",
-		"plates": [
-			{
-				"name": "Mini Margherita",
-				"description": "Kid-sized pizza with tomato and mozzarella.",
-				"price": 6.5
-			},
-			{
-				"name": "Spaghetti Butter & Cheese",
-				"description": "Simple pasta with butter and parmesan.",
-				"price": 5.5
-			},
-			{
-				"name": "Chicken Nuggets & Fries",
-				"description": "Crispy chicken bites with golden fries.",
-				"price": 7
-			},
-			{
-				"name": "Mini Lasagna",
-				"description": "Smaller portion of our classic lasagna.",
-				"price": 7.5
-			},
-			{
-				"name": "Mac & Cheese",
-				"description": "Cheesy pasta perfect for kids.",
-				"price": 6
-			}
-		]
-	},
-	{
-		"id": 10,
-		"slug": "desserts",
-		"prettyName": "Desserts",
-		"description": "End your meal with one of our sweet and delightful desserts.",
-		"plates": [
-			{
-				"name": "Tiramisu",
-				"description": "Classic Italian dessert with layers of mascarpone and coffee-soaked ladyfingers.",
-				"price": 6.5
-			},
-			{
-				"name": "Panna Cotta",
-				"description": "Creamy custard dessert with a berry coulis.",
-				"price": 6
-			},
-			{
-				"name": "Cannoli",
-				"description": "Crispy pastry shells filled with sweet ricotta cream.",
-				"price": 5.5
-			},
-			{
-				"name": "Gelato",
-				"description": "Choice of two scoops of our homemade Italian ice cream.",
+				"name": "Mango Lassi",
+				"description": "Creamy blended yogurt drink with sweet Alphonso mango.",
 				"price": 4.5
 			},
 			{
-				"name": "Affogato",
-				"description": "Vanilla gelato topped with a shot of espresso.",
-				"price": 5.5
-			}
-		]
-	},
-	{
-		"id": 11,
-		"slug": "beverages",
-		"prettyName": "Beverages",
-		"description": "Refresh yourself with our selection of drinks.",
-		"plates": [
-			{
-				"name": "Sparkling Water",
-				"description": "Chilled sparkling mineral water.",
-				"price": 2.5
+				"name": "Sweet Lassi",
+				"description": "Smooth, lightly sweetened yogurt drink.",
+				"price": 4
 			},
 			{
-				"name": "Still Water",
-				"description": "Chilled still mineral water.",
-				"price": 2
+				"name": "Salted Lassi",
+				"description": "Savory yogurt drink with a touch of salt and roasted cumin.",
+				"price": 4
 			},
 			{
-				"name": "Espresso",
-				"description": "Strong Italian coffee shot.",
-				"price": 2.5
-			},
-			{
-				"name": "Cappuccino",
-				"description": "Espresso with steamed milk and foam.",
+				"name": "Masala Chai",
+				"description": "Black tea brewed with milk, ginger, and warm spices.",
 				"price": 3.5
 			},
 			{
-				"name": "Lemonade",
-				"description": "Fresh homemade lemonade.",
-				"price": 3
-			}
-		]
-	},
-	{
-		"id": 12,
-		"slug": "wines",
-		"prettyName": "Wines",
-		"description": "Choose from our curated list of fine wines.",
-		"plates": [
-			{
-				"name": "Chianti",
-				"description": "Classic red wine from Tuscany.",
-				"price": 6.5
-			},
-			{
-				"name": "Pinot Grigio",
-				"description": "Crisp and refreshing white wine.",
-				"price": 6
-			},
-			{
-				"name": "Prosecco",
-				"description": "Sparkling wine from Veneto.",
-				"price": 7
-			},
-			{
-				"name": "Barolo",
-				"description": "Full-bodied red wine from Piedmont.",
-				"price": 9
-			},
-			{
-				"name": "Rosé",
-				"description": "Light and fruity wine perfect for any meal.",
-				"price": 6.5
+				"name": "Fresh Lime Soda",
+				"description": "Sparkling soda with fresh lime, served sweet or salted.",
+				"price": 3.5
 			}
 		]
 	}

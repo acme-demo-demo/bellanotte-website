@@ -22,17 +22,22 @@ import Dessert from "~/assets/images/dessert.png";
 import Mussels from "~/assets/images/mussels2.png";
 ---
 
-<Layout title="Home" pageTitle="Home" description="Welcome to our restaurant!">
+<Layout
+	title="Biryani Pot"
+	pageTitle="Biryani Pot — Authentic Indian Restaurant in Houston"
+	description="Houston's home for authentic Hyderabadi dum biryani, tandoor specialties, and rich North & South Indian curries."
+>
 	<Section class:list={"bg-white"}>
 		<Hero>
 			<div slot="hero-content-left" class="prose max-w-none max-lg:order-1">
-				<Badge title="il ristorante italiana" />
-				<h1 class="font-black">Real Italian food in a real Italian restaurant...</h1>
+				<Badge title="authentic indian kitchen" />
+				<h1 class="font-black">Houston's home for real dum biryani...</h1>
 
 				<p>
-					Experience the taste of Italy with our authentic dishes made from the finest ingredients. Indulge in
-					our wide variety of pizzas, pastas, and desserts, all crafted with love and tradition. Whether
-					you're dining in or taking out, we promise a memorable culinary experience.
+					Savor the flavors of India with dishes built on hand-ground spices and the finest ingredients.
+					From our signature Hyderabadi biryani to sizzling tandoor specialties and rich, slow-simmered
+					curries, every plate is made with care. Whether you're dining in or taking out, we promise a
+					memorable meal.
 				</p>
 
 				<span class="text-brand-green font-medium">✔ We also deliver</span>
@@ -48,7 +53,7 @@ import Mussels from "~/assets/images/mussels2.png";
 					src={PizzaHero}
 					height={600}
 					formats={["avif", "webp"]}
-					alt="A description of my image."
+					alt="A steaming plate of our signature Hyderabadi biryani"
 					loading={"eager"}
 					fetchpriority={"high"}
 				/>
@@ -62,7 +67,8 @@ import Mussels from "~/assets/images/mussels2.png";
 		<Heading>
 			<h2 slot="heading-title" class="font-black text-brand-green h2">Our dishes</h2>
 			<p slot="heading-content">
-				Explore our selection of authentic Italian dishes, from classic pizzas to homemade pastas.
+				Explore our kitchen's favorites, from our signature dum biryani to smoky tandoor grills and rich,
+				creamy curries.
 			</p>
 		</Heading>
 
@@ -73,12 +79,12 @@ import Mussels from "~/assets/images/mussels2.png";
 						class:list={"not-prose w-full h-auto"}
 						src={Pizza}
 						formats={["avif", "webp"]}
-						alt="A description of my image."
+						alt="A bowl of fragrant Hyderabadi dum biryani"
 					/>
-					<h3 class="h4 mt-0 font-black">Pasta &amp; Spaghetti</h3>
+					<h3 class="h4 mt-0 font-black">Biryani</h3>
 					<p>
-						Pasta is a staple of Italian cuisine, with a rich history dating back centuries. It comes in
-						various shapes and sizes, each suited to different sauces and preparations.
+						Our specialty. Long-grain basmati layered with marinated meats or vegetables, saffron, and our
+						house spice blend, then slow dum-cooked and served with cooling raita.
 					</p>
 				</div>
 			</div>
@@ -89,12 +95,12 @@ import Mussels from "~/assets/images/mussels2.png";
 						class:list={"not-prose w-full h-auto"}
 						src={Spaghetti}
 						formats={["avif", "webp"]}
-						alt="A description of my image."
+						alt="An assortment of curries with garlic naan"
 					/>
-					<h3 class="h4 mt-0 font-black">Pasta &amp; Spaghetti</h3>
+					<h3 class="h4 mt-0 font-black">Curries</h3>
 					<p>
-						Pasta is a staple of Italian cuisine, with a rich history dating back centuries. It comes in
-						various shapes and sizes, each suited to different sauces and preparations.
+						Slow-simmered classics from across India — butter chicken, paneer makhani, dal makhani, and
+						lamb rogan josh — finished with fresh cream, ghee, and hand-ground spices.
 					</p>
 				</div>
 			</div>
@@ -105,12 +111,12 @@ import Mussels from "~/assets/images/mussels2.png";
 						class:list={"not-prose w-full h-auto"}
 						src={Fish}
 						formats={["avif", "webp"]}
-						alt="A description of my image."
+						alt="Tandoor-grilled kebabs fresh off the skewer"
 					/>
-					<h3 class="h4 mt-0 font-black">Pasta &amp; Spaghetti</h3>
+					<h3 class="h4 mt-0 font-black">Tandoor</h3>
 					<p>
-						Pasta is a staple of Italian cuisine, with a rich history dating back centuries. It comes in
-						various shapes and sizes, each suited to different sauces and preparations.
+						Marinated and char-grilled in our blazing clay tandoor — tandoori chicken, seekh kebab, and
+						paneer tikka, served sizzling with mint chutney.
 					</p>
 				</div>
 			</div>
@@ -120,18 +126,19 @@ import Mussels from "~/assets/images/mussels2.png";
 	<Section class:list={"bg-white"}>
 		<Hero>
 			<div slot="hero-content-left" class="prose lg:order-2">
-				<h1 class="font-black">Pizza</h1>
+				<h1 class="font-black">Biryani</h1>
 
 				<p>
-					Pizza is a beloved dish that originated in Italy and has since become a global sensation. Its
-					versatility allows for endless combinations of toppings, from classic margherita with fresh
-					tomatoes, mozzarella, and basil, to more adventurous options like barbecue chicken or vegan cheese.
+					Biryani is the heart of our kitchen and the dish Houston knows us for. Marinated meats or
+					vegetables are layered with fragrant basmati rice, saffron, caramelized onions, and a blend of
+					whole spices, then sealed and slow-cooked in the traditional dum style so every grain takes on
+					the aroma.
 				</p>
 
 				<p>
-					Whether enjoyed at a cozy pizzeria or delivered to your doorstep, pizza brings people together and
-					satisfies cravings like no other food. Beyond its delicious taste, pizza also holds cultural
-					significance. It is often associated with gatherings, celebrations, and comfort.
+					From our signature Hyderabadi chicken biryani to tender goat dum biryani, each is served with
+					cooling raita and salan. More than a meal, biryani is the dish we bring out for gatherings,
+					celebrations, and the comfort of a table shared.
 				</p>
 
 				<div class="mt-8">
@@ -158,7 +165,7 @@ import Mussels from "~/assets/images/mussels2.png";
 					src={PizzaHero}
 					height={600}
 					formats={["avif", "webp"]}
-					alt="A description of my image."
+					alt="A bowl of fragrant Hyderabadi dum biryani"
 				/>
 			</div>
 		</Hero>
@@ -167,15 +174,15 @@ import Mussels from "~/assets/images/mussels2.png";
 	<Section class:list={"bg-white"}>
 		<Hero>
 			<div slot="hero-content-left" class="prose max-w-none max-lg:order-1">
-				<Badge color="red" title="delicious" />
+				<Badge color="red" title="chef's special" />
 				<h2 class="font-black h2 !my-4">Plate of the week</h2>
 
-				<span class="text-brand-red text-2xl font-bold italic">Fresh Mussels!</span>
+				<span class="text-brand-red text-2xl font-bold italic">Goat Dum Biryani!</span>
 
 				<p>
-					Our plate of the week is a delicious dish that changes every week. This week, we're featuring fresh
-					mussels cooked in a white wine and garlic sauce, served with a side of crispy fries. Don't miss out
-					on this limited-time offer!
+					Our chef's special changes every week. This week we're featuring our tender goat dum biryani —
+					bone-in goat slow-cooked with aromatic basmati, whole spices, and fresh herbs, sealed and
+					steamed to perfection. Served with raita and salan. Don't miss out on this limited-time feature!
 				</p>
 
 				<div class="mt-8">
@@ -188,7 +195,7 @@ import Mussels from "~/assets/images/mussels2.png";
 					src={Mussels}
 					height={600}
 					formats={["avif", "webp"]}
-					alt="A description of my image."
+					alt="This week's chef's special, goat dum biryani"
 				/>
 			</div>
 		</Hero>
@@ -247,18 +254,18 @@ import Mussels from "~/assets/images/mussels2.png";
 	<Section class:list={"bg-white"}>
 		<Hero>
 			<div slot="hero-content-left" class="prose max-w-none order-2">
-				<Badge title="dolce" />
+				<Badge title="sweets" />
 				<h2 slot="heading-title" class="font-black text-brand-green h2 !my-4">Desserts</h2>
 				<div slot="heading-content">
 					<p>
-						Indulge in our selection of sweet treats, from classic tiramisu to decadent chocolate cake. Our
-						desserts are the perfect way to end your meal on a high note.
+						Indulge in our house-made Indian sweets, from warm gulab jamun in rose-cardamom syrup to
+						creamy kheer and slow-churned kulfi. The perfect way to end your meal on a high note.
 					</p>
 
 					<p>
-						Experience the taste of Italy with our authentic dishes made from the finest ingredients.
-						Indulge in our wide variety of pizzas, pastas, and desserts, all crafted with love and
-						tradition. Whether you're dining in or taking out, we promise a memorable culinary experience.
+						Savor the flavors of India with dishes made from the finest ingredients and hand-ground
+						spices. From signature dum biryani to tandoor specialties and rich curries, every plate is
+						crafted with care. Whether you're dining in or taking out, we promise a memorable meal.
 					</p>
 
 					<div class="mt-8">
@@ -273,7 +280,7 @@ import Mussels from "~/assets/images/mussels2.png";
 					src={Dessert}
 					height={600}
 					formats={["avif", "webp"]}
-					alt="A description of my image."
+					alt="House-made Indian sweets including gulab jamun and kheer"
 				/>
 			</div>
 		</Hero>
@@ -283,12 +290,12 @@ import Mussels from "~/assets/images/mussels2.png";
 	<Section class:list={"bg-white"}>
 		<Hero>
 			<div slot="hero-content-left" class="prose max-w-none">
-				<Badge color="red" title="benvenuto" />
+				<Badge color="red" title="welcome" />
 				<h2 slot="heading-title" class="font-black text-brand-red h2 !my-4">Drop by and say hello</h2>
 				<div slot="heading-content">
 					<p>
-						We're located in the heart of the city, just a stone's throw away from the main square. Our
-						restaurant is the perfect place to enjoy a delicious meal with friends and family.
+						You'll find us on Richmond Avenue in southwest Houston, an easy stop for lunch or dinner. Our
+						dining room is the perfect place to enjoy a warm, home-style meal with friends and family.
 					</p>
 
 					<span class="text-brand-red font-medium">
@@ -307,7 +314,7 @@ import Mussels from "~/assets/images/mussels2.png";
 					src={Dessert}
 					height={600}
 					formats={["avif", "webp"]}
-					alt="A description of my image."
+					alt="House-made Indian sweets including gulab jamun and kheer"
 				/>
 			</div>
 		</Hero>

@@ -33,7 +33,7 @@ export const menuMain = [
 
 export const footerPrimary = [
     {
-        title: "Navigatie",
+        title: "Navigation",
         items: [
             { name: "home", url: "/" },
         ],
@@ -53,7 +53,7 @@ export const footerTertiary = [
     {
         title: "Links",
         items: [
-            { name: "privacybeleid", url: '/privacy-policy' },
+            { name: "Privacy Policy", url: '/privacy-policy' },
             { name: "api status", url: "/api-status" },
         ],
     },
